@@ -4,8 +4,6 @@ metadata:
   creationTimestamp: "2025-09-29T17:52:28Z"
   name: web-01-hpa
   namespace: aplicacion-main
-  resourceVersion: "4937691"
-  uid: 4373eabf-3537-4dc9-bd83-1c01cf401fc8
 spec:
   maxReplicas: 21
   metrics:

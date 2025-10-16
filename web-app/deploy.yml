@@ -3,7 +3,6 @@ kind: Deployment
 metadata:
   annotations:
     deployment.kubernetes.io/revision: "1"
-  generation: 4
   name: web-01
   namespace: aplicacion-main
 spec:

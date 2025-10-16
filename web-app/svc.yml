@@ -3,7 +3,6 @@ kind: Service
 metadata:
   name: web-01
   namespace: aplicacion-main
-  resourceVersion: "193176"
 spec:
   clusterIP: 10.217.4.146
   clusterIPs:
